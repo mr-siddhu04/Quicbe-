@@ -1,0 +1,6 @@
+{
+  "name": "Dealshub Quicks Merchant",
+  "description": "A quick-commerce merchant manager application for local stores on the Dealshub marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
